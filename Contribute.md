@@ -2,7 +2,7 @@
 
 [fork]: https://github.com/IdentityMan/MasterclassELDK27/fork
 [pr]: https://github.com/IdentityMan/MasterclassELDK27/compare
-[code-of-conduct]: Code_of_Conduct.md
+[code-of-conduct]: Code-of-Conduct.md
 
 Follow these guidelines for contributing to this project.
 
@@ -15,7 +15,7 @@ Please note that this project is released with a [Contributor Code of Conduct][c
 3. Make your change or changes
 4. Push to your fork and [submit a pull request][pr]
 5. Add at least one reviewer from [Cloud-Architekt](https://github.com/Cloud-Architekt), [IdentityMan](https://github.com/IdentityMan), [JanVidarElven](https://github.com/JanVidarElven), [KlaBier](https://github.com/KlaBier), [Merill](https://github.com/merill)
-6. Pat your self on the back and wait for your pull request to be reviewed and merged.
+6. Pat yourself on the back and wait for your pull request to be reviewed and merged.
 
 Here are a few things you can do that will increase the likelihood of your pull request being accepted:
 

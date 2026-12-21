@@ -15,7 +15,7 @@ There are several options for bringing your own tenant, these are the most commo
 
 Detailed instructions in the next sub-sections:
 
-### Onw Company Dev/Test environments
+### Own Company Dev/Test environments
 
 If you are part of a Company or Organization and have a work account, you can use that as a starting point for your own lab environment. We do not recommend using your production tenant for following the labs, so you should either have access to a test/dev/demo tenant or have the opportunity to create another tenant.
 
@@ -23,7 +23,7 @@ To create another tenant using your work account, follow the instructions here: 
 
 ### Microsoft Demo eXperiences
 
-If you are a Microsoft Partner enrolled in the Partner Network or an Microsoft Employee, you can use the Microsoft Demo exPeriences portal <https://cdx.transform.microsoft.com/> to create a tenant using the "Microsoft 365 Enterprise Demo Content Pack". PS! There are limitations to how many tenants you can have in total, where the current limitations are:
+If you are a Microsoft Partner enrolled in the Partner Network or a Microsoft Employee, you can use the Microsoft Demo exPeriences portal <https://cdx.transform.microsoft.com/> to create a tenant using the "Microsoft 365 Enterprise Demo Content Pack". PS! There are limitations to how many tenants you can have in total, where the current limitations are:
 
 Microsoft Users:
 
@@ -79,7 +79,7 @@ Depending on what kind of Tenant you have been able to set up yourself from abov
 ## What Privilege do I need?
 
 While we will for each lab instruction provide details on a least-privilege role permission for the task, but you can expect that some tasks will require up to Global Administrator in the Demo Tenant, or at least access to a person that is GA and can do the task for you. Typically these are Admin Consents and like.
-We strongly recommend using a member account in the test or lab tenant for testing scenarios to avoid the limitations of B2B users and reduces complexity by potential cross-tenant scenarios..
+We strongly recommend using a member account in the test or lab tenant for testing scenarios to avoid the limitations of B2B users and reduce complexity by potential cross-tenant scenarios.
 
 ## Do I need any installed software?
 
@@ -91,13 +91,13 @@ Yes, some labs require access to an Azure Subscription, but these labs can also 
 
 If you can bring your own Azure Subscription, we recommend one of the following setups:
 
-1. If using your own company work account and demo environment, contact your administrator and see if you can get a test/dev Azure Subscription by your company, or..
+1. If using your own company work account and demo environment, contact your administrator and see if you can get a test/dev Azure Subscription by your company.
 2. Create an Azure Trial Subscription by using the instructions above.
 
 You will probably find you in a situation where you have a separate demo tenant (CDX, M365 Developer, etc), and the Azure Subscription connected to your Organization tenant. While you can reassociate Azure Subscriptions to other tenants, we recommend deploying Azure Lighthouse delegation instead for giving access to Azure between tenants.
 
-See [resources and Bicep deployment file for Azure Lighthouse](../resources/resource-1-azure-lighthouse/) for more details.
+See the [Azure Lighthouse documentation](https://learn.microsoft.com/en-us/azure/lighthouse/overview) for more details.
 
-## What if I am not able to bring your own tenant to the Identity Master Class?
+## What if I am not able to bring my own tenant to the Identity Master Class?
 
 You will be able to bring the labs home and do them at a later time. We will strongly encourage attendees to work together with your side-person on the day, so that you can collaborate on the labs if you don't have access yourself.

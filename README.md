@@ -4,12 +4,12 @@ This repository contains labs, resources and the presentation used for attendees
 
 ## Labs
 
-Check the [Lab Instructions](labs/Readme.md) to prepare for the Identity Master Class at Experts Live Denmark 2026.
+Check the [Lab Instructions](labs/Readme.md) to prepare for the Identity Master Class at Experts Live Denmark 2027.
 
 - [Lab 1 - Lab Name](labs/lab-1-lab-name/lab-1-lab-name.md)
 - [Lab 2 - Lab Name](labs/lab-2-lab-name/lab-2-lab-name.md)
 - [Lab 3 - Lab Name](labs/lab-3-lab-name/lab-3-lab-name.md)
-- [Lab 4 - Lab Name](labs/lab-4-lab-name/lab-4-lab-name/.md)
+- [Lab 4 - Lab Name](labs/lab-4-lab-name/lab-1-lab-name.md)
 
 ## Resources
 
@@ -26,4 +26,4 @@ Further resources are available in the [resources](resources) folder:
 
 ## Contributing and Code of Conduct
 
-Please read our [Contributing Guide](Contribute.md) and [Code of Conduct](Code-of-Conduct.md) for details on on contribution and the process for submitting pull requests to us.
+Please read our [Contributing Guide](Contribute.md) and [Code of Conduct](Code-of-Conduct.md) for details on contribution and the process for submitting pull requests to us.
