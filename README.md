@@ -4,7 +4,7 @@ This repository contains labs, resources and the presentation used for attendees
 
 ## Labs
 
-Check the [Lab Instructions](/Users/thomas/Coding/MasterclassELDK27/labs/Readme.md) to prepare for the Identity Master Class at Experts Live Denmark 2026.
+Check the [Lab Instructions](labs/Readme.md) to prepare for the Identity Master Class at Experts Live Denmark 2026.
 
 - [Lab 1 - Lab Name](labs/lab-1-lab-name/lab-1-lab-name.md)
 - [Lab 2 - Lab Name](labs/lab-2-lab-name/lab-2-lab-name.md)
