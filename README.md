@@ -9,7 +9,7 @@ Check the [Lab Instructions](labs/Readme.md) to prepare for the Identity Master 
 - [Lab 1 - Lab Name](labs/lab-1-lab-name/lab-1-lab-name.md)
 - [Lab 2 - Lab Name](labs/lab-2-lab-name/lab-2-lab-name.md)
 - [Lab 3 - Lab Name](labs/lab-3-lab-name/lab-3-lab-name.md)
-- [Lab 4 - Lab Name](labs/lab-4-lab-name/lab-1-lab-name.md)
+- [Lab 4 - Lab Name](labs/lab-4-lab-name/lab-4-lab-name.md)
 
 ## Resources
 
